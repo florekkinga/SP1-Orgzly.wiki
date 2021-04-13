@@ -1,0 +1,19 @@
+# Cel projektu
+Projekt ma za zadanie rozszerzyć istniejące funkcjonalności aplikacji Orgzly, która służy do notowania w formacie org-mode. Celem naszego projektu jest dodanie możliwości synchronizacji plików poprzez wykorzystanie protokołu SSH. 
+
+# Identyfikacja i opis wymagań
+Wymagania, które powinno realizować oprogramowanie:
+* użytkownik powinien mieć możliwość wyboru synchronizacji poprzez SSH w momencie kliknięcia odpowiedniego przycisku w menu synchronizacji.
+* po wyborze metody synchronizacji plików, aplikacja powinna wyświetlać menu logowania.
+* menu logowania dla metody synchronizacji poprzez SSH ma umożliwiać wprowadzenie adresu serwera, nazwy użytkownika oraz hasła.
+* dodatkowo, menu logowania powinno posiadać przycisk umożliwiający wgranie klucza SSH, którym będzie można się zalogować.
+* aplikacja powinna obsługiwać błędy podczas logowania; powinnien zostać wyświetlony odpowiedni komunikat w zależności od błędu.
+* użytkownik po utworzeniu nowej notatki poprzez kliknięcie przycisku w menu ma mieć możliwość umieszczania pliku na serwerze (przycisk synchronizacji na serwer).
+* w momencie kliknięcia przycisku synchronizacji z serwera, pliki powinny być pobrane oraz zapisane w pamięci urządzenia.
+* synchronizacja plików odbywa się przy pomocy protokołu SSH.
+* menu Repositories zawiera dodatkową opcję SSH Connection.
+
+# Design
+![](https://ibb.co/qxS0Mh4)
+![](https://ibb.co/LYtpwYn)
+![](https://ibb.co/Z8ZBLcc)
