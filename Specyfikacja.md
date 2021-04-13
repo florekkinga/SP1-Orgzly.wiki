@@ -14,6 +14,3 @@ Wymagania, które powinno realizować oprogramowanie:
 * menu Repositories zawiera dodatkową opcję SSH Connection.
 
 # Design
-![](https://ibb.co/qxS0Mh4)
-![](https://ibb.co/LYtpwYn)
-![](https://ibb.co/Z8ZBLcc)
