@@ -28,6 +28,10 @@ W związku z tymi przewidywaniami nie będzie możliwe zaimplementowanie zarówn
 
 > Stworzenie testowego serwera SSH/SFTP
 
+> Dodanie przycisku SSH do view Repositories gdy nie ma jeszcze podpiętego żadnego repository (layout)
+
+> Obsługa przycisku SSH w Repository Activity, gdy nie ma jeszcze podpiętego żadnego repository
+
 ## Sprint 3 - 28.04.2021
 > Implementacja połączenia SFTP wraz ze wstępną implementacją przesyłania plików 
 
