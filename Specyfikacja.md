@@ -14,3 +14,4 @@ Wymagania, które powinno realizować oprogramowanie:
 * menu Repositories zawiera dodatkową opcję SSH Connection.
 
 # Design
+![](https://i.ibb.co/MCLMSm5/Webp-net-resizeimage-2.jpg)![](https://i.ibb.co/Jsw0BPS/Webp-net-resizeimage-3.jpg)![](https://i.ibb.co/JkhR3H8/Webp-net-resizeimage-1.jpg)
