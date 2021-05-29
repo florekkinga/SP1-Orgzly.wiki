@@ -9,14 +9,18 @@
 
 5. Przycisk _TEST CONNECTION_ sprawdza połączenie z serwerem i wyświetla informację o statusie. W momencie wystąpienia problemu pod przyciskiem pojawia się treść wyjątku. `PASSED`
 
-6. Po utworzeniu notatki i kliknięciu przycisku synchronizacji pliki powinny zostać pobrane z serwera (jeśli istnieją) oraz wysłane z pamięci urządzenia na serwer. `PASSED`
+6. Po ponownym wejściu w zapisane repozytorium SSH użytkownik powinien mieć możliwość edycji zapisanej już konfiguracji połączenia. `PASSED`
 
-7. Użytkownik powinien mieć możliwość nadpisania swojej wersji notatki/notatek z serwera lub z aplikacji. `PASSED`
+7. Po utworzeniu notatki i kliknięciu przycisku synchronizacji pliki powinny zostać pobrane z serwera (jeśli istnieją) oraz wysłane z pamięci urządzenia na serwer. `PASSED`
 
-8. Po zmianie nazwy notatki, nazwa powinna zostać również zmieniona na serwerze. `PASSED`
+8. Użytkownik powinien mieć możliwość nadpisania swojej wersji notatki/notatek z serwera lub z aplikacji. `PASSED`
 
-9. Po usunięciu notatki z zaznaczoną opcją _Delete linked remote notebook_, notatka powinna zostać również usunięta. `PASSED`
+9. Po zmianie nazwy notatki, nazwa powinna zostać również zmieniona na serwerze. `PASSED`
 
-10. W przypadku wykrycia przez aplikację różnicy między notatkami, podczas synchronizacji powinien pojawić się komunikat _Both local and remote notebook have been modified_. `PASSED`
+10. Po usunięciu notatki z zaznaczoną opcją _Delete linked remote notebook_, notatka powinna zostać również usunięta. `PASSED`
 
-11. W przypadku kiedy notatka na serwerze istnieje, a użytkownik utworzy nową notatkę z poziomu aplikacji o takiej samej nazwie i kliknie przycisk synchronizacji, aplikacja powinna zablokować taką transakcję oraz wyświetlić komunikat błędu: _Notebook has no link and one or more remote notebooks with the same name exist_. `PASSED`
+11. Po usunięciu notatki bez zaznaczonej opcji _Delete linked remote notebook_, notatka powinna zostać usunięta tylko z aplikacji, natomiast na serwerze powinna ona nadal istnieć. `PASSED`
+
+12. W przypadku wykrycia przez aplikację różnicy między notatkami, podczas synchronizacji powinien pojawić się komunikat _Both local and remote notebook have been modified_. `PASSED`
+
+13. W przypadku kiedy notatka na serwerze istnieje, a użytkownik utworzy nową notatkę z poziomu aplikacji o takiej samej nazwie i kliknie przycisk synchronizacji, aplikacja powinna zablokować taką transakcję oraz wyświetlić komunikat błędu: _Notebook has no link and one or more remote notebooks with the same name exist_. `PASSED`
