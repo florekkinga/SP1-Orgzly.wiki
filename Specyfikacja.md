@@ -15,3 +15,8 @@ Wymagania, które powinno realizować oprogramowanie:
 
 # Design
 ![](https://i.ibb.co/MCLMSm5/Webp-net-resizeimage-2.jpg)![](https://i.ibb.co/Jsw0BPS/Webp-net-resizeimage-3.jpg)![](https://i.ibb.co/JkhR3H8/Webp-net-resizeimage-1.jpg)
+
+# Finalne UI
+![](https://ibb.co/1b2h8M0)![](https://ibb.co/VpC0nyX)![](https://ibb.co/ByRbkn4)
+
+
