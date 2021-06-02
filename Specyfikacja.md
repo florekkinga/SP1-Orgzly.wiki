@@ -22,3 +22,5 @@ Wymagania, które powinno realizować oprogramowanie:
 ![](https://i.ibb.co/SRF3JRK/sync.png)
 
 
+
+
