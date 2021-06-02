@@ -21,6 +21,8 @@ Wymagania, które powinno realizować oprogramowanie:
 ![](https://i.ibb.co/qgCRL0w/ssh.png)
 ![](https://i.ibb.co/SRF3JRK/sync.png)
 
+# Użyte biblioteki
+1. Funkcjonalność synchronizacji plików za pomocą protokołu SSH została dostarczona przy użyciu biblioteki Jsch, która jest oparta o licencję BSD
 
 
 
