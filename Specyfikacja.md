@@ -17,6 +17,6 @@ Wymagania, które powinno realizować oprogramowanie:
 ![](https://i.ibb.co/MCLMSm5/Webp-net-resizeimage-2.jpg)![](https://i.ibb.co/Jsw0BPS/Webp-net-resizeimage-3.jpg)![](https://i.ibb.co/JkhR3H8/Webp-net-resizeimage-1.jpg)
 
 # Finalne UI
-![](https://i.ibb.co/wY63M7d/repositiories.png)![](https://i.ibb.co/G3MfYwg/ssh-connection.png)![](https://i.ibb.co/QPGL0D8/sync.png)
+![](https://i.ibb.co/44pGwkp/repos.png)![](https://i.ibb.co/qgCRL0w/ssh.png)![](https://i.ibb.co/SRF3JRK/sync.png)
 
 
