@@ -10,3 +10,6 @@ Wymagania, które powinno realizować oprogramowanie:
 * w momencie kliknięcia przycisku synchronizacji z serwera, pliki powinny być pobrane oraz zapisane w pamięci urządzenia.
 * synchronizacja plików odbywa się przy pomocy protokołu SSH.
 * menu Repositories zawiera dodatkową opcję SSH Connection.
+
+# Spełnione wymagania
+Wszystkie powyższe wymagania zostały zrealizowane.
