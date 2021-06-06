@@ -1,1 +1,2 @@
-Wiki zawiera dokumentację projektu.
+# Identyfikacja i opis wymagań
+
