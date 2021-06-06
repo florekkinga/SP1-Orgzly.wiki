@@ -13,3 +13,12 @@ Wymagania, które powinno realizować oprogramowanie:
 
 # Spełnione wymagania
 Wszystkie powyższe wymagania zostały zrealizowane.
+
+# Instrukcja instalacji/wdrożenia
+
+# Instrukcja użytkowania
+
+# Zakres odpowiedzialności
+* User Interface (UI) - Kinga Florek
+* Wdrożenie biblioteki Jsch oraz wykorzystanie jej do utworzenia połączenia SSH - Jakub Popielarz
+* Integracja UI z backend'em - Radosław Mikołajczyk
