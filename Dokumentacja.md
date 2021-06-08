@@ -57,6 +57,59 @@ Aby dodać klucz publiczny, należy kliknąć w przycisk _LOAD SSH PUBLIC KEY (O
 
 ![](https://github.com/florekkinga/SP1-Orgzly/blob/main/Dokumentacja/wiki_images/SSH_Key.PNG)
 
+Zalecane jest przetestować połączenie przed zapisaniem repozytorium. W tym celu należy kliknąć przycisk _TEST CONNECTION_.
+
+![](https://github.com/florekkinga/SP1-Orgzly/blob/main/Dokumentacja/wiki_images/test_connection_1.PNG)
+
+Informacja o rezultacie testowego połączenia z serwerem jest widoczna pod przyciskiem _TEST CONNECTION_. Jeśli połączenie zostało nawiązane poprawnie można zapisać repozytorium klikając w ikonkę w prawym górnym rogu.
+
+![](https://github.com/florekkinga/SP1-Orgzly/blob/main/Dokumentacja/wiki_images/save_repo.PNG)
+
+Po zapisaniu nowo utworzone repozytorium zostaje dodane do _Repositories_, z którego poziomu możemy je usunąć (poprzez dłuższe kliknięcie w dane repozytorium) lub edytować klikając na dane repozytorium.
+
+![](https://github.com/florekkinga/SP1-Orgzly/blob/main/Dokumentacja/wiki_images/saved_repo_view.PNG)
+
+Po ukończonej konfiguracji można przejść do ekranu początkowego klikając ikony powrotu w lewym górnym rogu.
+
+Aby utworzyć nową notatkę należy nacisnąć _+_ w prawym dolnym rogu.
+
+![](https://github.com/florekkinga/SP1-Orgzly/blob/main/Dokumentacja/wiki_images/new_note.PNG)
+
+Po utworzeniu notatki/notatek w celu synchronizacji plików z repozytorium SSH należy kliknąć:
+1. Ikonę w lewym górnym rogu.
+
+![](https://github.com/florekkinga/SP1-Orgzly/blob/main/Dokumentacja/wiki_images/sync_way1.PNG)
+
+Z tego poziomu należy kliknąć:
+
+![](https://github.com/florekkinga/SP1-Orgzly/blob/main/Dokumentacja/wiki_images/sync_way1_click.PNG)
+
+2. Lub ikonę w prawym górnym rogu.
+
+![](https://github.com/florekkinga/SP1-Orgzly/blob/main/Dokumentacja/wiki_images/sync_way2.PNG)
+
+Oraz przycisk _Sync_:
+
+![](https://github.com/florekkinga/SP1-Orgzly/blob/main/Dokumentacja/wiki_images/sync_way2_click.PNG)
+
+Po synchronizacji notatki z serwera zostaną ściągnięte do aplikacji, natomiast notatki z aplikacji zostaną wysłane na serwer.
+
+![](https://github.com/florekkinga/SP1-Orgzly/blob/main/Dokumentacja/wiki_images/sync_result.PNG)
+
+W przypadku wystąpienia konfliktu między notatkami lub chęci jej nadpisania, należy dłużej kliknąć na wybraną notatkę oraz wybrać odpowiednią opcję.
+1. Pierwsza ikona z strzałką w dół nadpisuje notatkę, pobierając ją z serwera SSH.
+2. Druga ikona z strzałką w górę nadpisuje notatkę, wysyłając ją na serwer SSH.
+
+![](https://github.com/florekkinga/SP1-Orgzly/blob/main/Dokumentacja/wiki_images/overwriting.PNG)
+
+Z tego poziomu są dostępne inne opcje dostępne po kliknięciu w trzy kropki znajdujące się obok dwóch ikon do nadpisywania notatki:
+
+![](https://github.com/florekkinga/SP1-Orgzly/blob/main/Dokumentacja/wiki_images/other_sync_options.PNG)
+
+1. _Rename_ zmienia nazwę notatki zarówno w aplikacji jak i na serwerze SSH.
+2. _Set Link_ zmienia link do repozytorium.
+3. _Export_ służy do eksportu danej notatki.
+4. _Delete_ usuwa notatkę (z możliwością wyboru usunięcia jej zarówno z serwera).
 
 # Zakres odpowiedzialności
 * User Interface (UI) - Kinga Florek
