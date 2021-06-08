@@ -108,7 +108,7 @@ Z tego poziomu są dostępne inne opcje dostępne po kliknięciu w trzy kropki z
 
 1. _Rename_ zmienia nazwę notatki zarówno w aplikacji jak i na serwerze SSH.
 2. _Set Link_ zmienia link do repozytorium.
-3. _Export_ służy do eksportu danej notatki.
+3. _Export_ służy do eksportu danej notatki do pamięci wewnętrznej urządzenia.
 4. _Delete_ usuwa notatkę (z możliwością wyboru usunięcia jej zarówno z serwera).
 
 # Zakres odpowiedzialności
