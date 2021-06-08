@@ -65,7 +65,7 @@ Informacja o rezultacie testowego połączenia z serwerem jest widoczna pod przy
 
 ![](https://github.com/florekkinga/SP1-Orgzly/blob/main/Dokumentacja/wiki_images/save_repo.PNG)
 
-Po zapisaniu nowo utworzone repozytorium zostaje dodane do _Repositories_, z którego poziomu możemy je usunąć (poprzez dłuższe kliknięcie w dane repozytorium) lub edytować klikając na dane repozytorium.
+Po zapisaniu nowo utworzone repozytorium zostaje dodane do _Repositories_, z którego poziomu możemy je usunąć (poprzez dłuższe kliknięcie w dane repozytorium, a następnie _Delete_) lub edytować klikając na dane repozytorium.
 
 ![](https://github.com/florekkinga/SP1-Orgzly/blob/main/Dokumentacja/wiki_images/saved_repo_view.PNG)
 
