@@ -17,7 +17,7 @@
 
 9. Po zmianie nazwy notatki, nazwa powinna zostać również zmieniona na serwerze. `PASSED`
 
-10. Po usunięciu notatki z zaznaczoną opcją _Delete linked remote notebook_, notatka powinna zostać również usunięta. `PASSED`
+10. Po usunięciu notatki z zaznaczoną opcją _Delete linked remote notebook_, notatka powinna zostać również usunięta z serwera. `PASSED`
 
 11. Po usunięciu notatki bez zaznaczonej opcji _Delete linked remote notebook_, notatka powinna zostać usunięta tylko z aplikacji, natomiast na serwerze powinna ona nadal istnieć. `PASSED`
 
