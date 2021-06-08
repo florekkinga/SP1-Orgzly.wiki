@@ -24,6 +24,7 @@ Plik można pobrać z repozytorium: [SP1_Orgzly](https://github.com/florekkinga/
 Po pobraniu plik należy zainstalować bezpośrednio na urządzeniu.
 # Instrukcja użytkowania
 Po uruchomieniu aplikacji uruchomi się ekran z notebookami.
+
 ![](https://github.com/florekkinga/SP1-Orgzly/blob/main/Dokumentacja/wiki_images/main_screen.PNG)
 
 # Zakres odpowiedzialności
