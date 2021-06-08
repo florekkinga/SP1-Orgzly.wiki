@@ -15,7 +15,9 @@ Wymagania, które powinno realizować oprogramowanie:
 Wszystkie powyższe wymagania zostały zrealizowane.
 
 # Instrukcja instalacji/wdrożenia
+Aplikacja _Orgzly_ jest dostępna wyłącznie na urządzenia z systemem android.
 
+Z uwagi na fakt, że nowa funkcjonalność aplikacji nie jest dostępna w Google Play, jej instalacja będzie wymagała pobrania z repozytorium pliku instalacyjnego _Orgzly.apk_
 # Instrukcja użytkowania
 
 # Zakres odpowiedzialności
