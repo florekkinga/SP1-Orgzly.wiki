@@ -18,7 +18,12 @@ Wszystkie powyższe wymagania zostały zrealizowane.
 Aplikacja _Orgzly_ jest dostępna wyłącznie na urządzenia z systemem android.
 
 Z uwagi na fakt, że nowa funkcjonalność aplikacji nie jest dostępna w Google Play, jej instalacja będzie wymagała pobrania z repozytorium pliku instalacyjnego _Orgzly.apk_
+
+Plik można pobrać z repozytorium: [SP1_Orgzly](https://github.com/florekkinga/SP1-Orgzly/)
+
+Po pobraniu plik należy zainstalować bezpośrednio na urządzeniu.
 # Instrukcja użytkowania
+
 
 # Zakres odpowiedzialności
 * User Interface (UI) - Kinga Florek
